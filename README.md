@@ -2,6 +2,10 @@
 
 **Make progress visible.** A free, responsive academic productivity dashboard for students who want to plan, track and improve their study habits.
 
+## Live app
+
+[Launch StudyDesk](https://studydesk-eosin-ten.vercel.app/)
+
 ## Features
 
 - Custom subjects, chapters and exam dates
@@ -19,7 +23,7 @@ Open `index.html` in a modern browser. No installation, account, API key or serv
 
 ## Hosting
 
-The app is ready for GitHub Pages. In repository **Settings → Pages**, select **Deploy from a branch**, `main`, `/ (root)`, then Save.
+The production app is hosted on Vercel. The app is also ready for GitHub Pages. In repository **Settings → Pages**, select **Deploy from a branch**, `main`, `/ (root)`, then Save.
 
 ## Privacy
 
